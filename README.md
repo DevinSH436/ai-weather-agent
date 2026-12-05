@@ -64,7 +64,7 @@ flowchart LR
 ## Project Structure
 
 ```
-AI-based-Weather-Agent/
+ai-weather-agent/
 ├── fastapi_datacollection.py   # FastAPI app: registration form, /register, /users
 ├── n8n_workflow.json           # Exported n8n workflow (schedule -> fetch users -> AI agent)
 ├── workflow_diagram.png        # Visual of the n8n workflow
